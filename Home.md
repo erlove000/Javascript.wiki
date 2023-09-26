@@ -1,1 +1,10 @@
-Welcome to the Javascript wiki!
+<html>
+<head>
+<title>
+Documents
+</title>
+</head>
+<body>
+<a>HOME</a>
+<a>ABOUTUS</a>
+<a>CONTACTUS</a>
